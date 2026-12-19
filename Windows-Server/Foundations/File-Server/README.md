@@ -44,17 +44,14 @@ It includes:
 * Shadow Copies / Previous Versions.
 * File Auditing using Event Viewer.
 
-[Open Lab](./Advanced-File-Server-Features)
+[Open Lab](../../Projects/Advanced-Windows-File-Server/)
 
 ---
 
-## Final Structure
+## Lab Locations
 
-```text
-File-Server/
-├── Basic-Department-Share-and-NTFS/
-└── Advanced-File-Server-Features/
-```
+- Basic department file shares and NTFS permissions: [Foundation lab](./Basic-Department-Share-and-NTFS/)
+- Advanced File Server features: [Selected project](../../Projects/Advanced-Windows-File-Server/)
 
 ---
 

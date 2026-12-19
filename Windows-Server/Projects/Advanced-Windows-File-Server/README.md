@@ -2,7 +2,7 @@
 
 ## Overview
 
-This lab builds on the previous File Server lab.
+This lab builds on the [Basic File Server lab](../../Foundations/File-Server/Basic-Department-Share-and-NTFS/).
 
 In the first File Server lab, the shared folder was hosted on `DC01`.
 
